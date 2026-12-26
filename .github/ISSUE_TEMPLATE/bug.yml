@@ -1,0 +1,36 @@
+name: "버그 신고 · Bug report"
+description: "문제를 재현할 수 있는 최소한의 정보만 적어 주세요. Reports in English are welcome."
+body:
+  - type: markdown
+    attributes:
+      value: "공개 글입니다. 토큰, 환경변수, 원본 로그, 개인 폴더 경로는 올리지 마세요. Remove private data before posting."
+  - type: input
+    id: version
+    attributes:
+      label: "앱 버전 · Version"
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: "Windows 및 화면 배율 · Windows and display scale"
+      placeholder: "Windows 11 x64, 150%"
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "실행 방식 · Launch method"
+      options: ["Python", "Node.js", "npm", "EXE", "해당 없음 / Other"]
+  - type: textarea
+    id: steps
+    attributes:
+      label: "재현 순서 · Steps to reproduce"
+      placeholder: "예시) 봇 등록 → 프로젝트 폴더 선택 → 취소"
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: "예상한 동작과 실제 결과 · Expected and actual behavior"
+    validations:
+      required: true

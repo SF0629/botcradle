@@ -1,0 +1,16 @@
+name: "기능 제안 · Feature request"
+description: "봇을 관리할 때 불편했던 작업을 알려 주세요. English is welcome."
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: "평소 어떻게 작업하시나요? · Current workflow"
+      description: "토큰, 원본 로그, 비공개 프로젝트 정보는 제외해 주세요."
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "어떤 점이 달라지면 좋을까요? · Desired outcome"
+    validations:
+      required: true

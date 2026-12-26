@@ -1,0 +1,154 @@
+.titlebar {
+  grid-row: 1;
+  grid-column: 1/-1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 36px;
+  color: #ced0dc;
+  background: #1b1c22;
+  z-index: 20;
+  padding-left: 4px;
+}
+.titlebar > button {
+  width: 32px;
+  height: 28px;
+  border-radius: 5px;
+}
+.titlebar > button:first-child {
+  margin-right: 2px;
+}
+.titlebar > button svg {
+  width: 16px;
+  height: 16px;
+}
+.titlebar button:focus-visible {
+  outline-offset: -2px;
+}
+.titlebar button:disabled {
+  opacity: 0.48;
+}
+/* Wry enables WebView2's native caption hit testing. Keep input over menus,
+   buttons and modal backdrops in the web view. Older runtimes use Bar's fallback. */
+body:not(:has(dialog[open])) .dragZone {
+  -webkit-app-region: drag;
+  app-region: drag;
+}
+.dragZone {
+  flex: 1;
+  height: 100%;
+  min-width: 12px;
+}
+.winButtons {
+  height: 100%;
+  display: flex;
+}
+.winButtons button {
+  width: 46px;
+  height: 100%;
+  color: #f6f7fb;
+}
+.winButtons svg {
+  width: 14px;
+  height: 14px;
+  stroke-width: 1.7;
+}
+.winButtons .winclose:hover:not(:disabled) {
+  background: #c42b1c;
+}
+.menubar {
+  position: relative;
+  display: flex;
+  height: 30px;
+  align-items: center;
+  margin-left: 3px;
+}
+.menubar > button {
+  width: 50px;
+  height: 28px;
+  color: inherit;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.menubar > button:nth-child(4) {
+  width: 63px;
+}
+.menubar > button[aria-expanded="true"] {
+  background: #2c2e36;
+  color: #f6f7fb;
+}
+.dropdown {
+  z-index: 35;
+  position: absolute;
+  top: 31px;
+  min-width: 240px;
+  background: #25262e;
+  border: 1px solid #434551;
+  border-radius: 8px;
+  box-shadow:
+    0 14px 32px #0007,
+    0 4px 8px #0004;
+  padding: 5px;
+  color: #f4f4fa;
+  max-height: calc(100vh - 44px);
+  overflow: auto;
+}
+.dropdown button {
+  justify-content: flex-start;
+  font:
+    500 14px Pretendard,
+    sans-serif;
+  height: 32px;
+  padding: 0 10px;
+  gap: 9px;
+  white-space: nowrap;
+  width: 100%;
+  border-radius: 5px;
+}
+.dropdown[data-register] button:not(.hot):hover {
+  background: transparent;
+  color: inherit;
+}
+.dropdown button.hot:not(:disabled),
+.dropdown:not([data-register]) button:hover:not(:disabled) {
+  background: #393b46;
+}
+.dropdown button span {
+  display: flex;
+  width: 17px;
+  color: #cecfdc;
+}
+.dropdown [aria-checked="true"] span {
+  color: var(--accent);
+}
+.dropdown kbd {
+  margin-left: auto;
+  font-size: 13px;
+  color: #b3b6c6;
+}
+.dropdown hr {
+  border: 0;
+  border-top: 1px solid #42444e;
+  margin: 5px 4px;
+}
+dialog .information {
+  white-space: pre-wrap;
+  line-height: 1.75;
+  font-weight: 520;
+  user-select: text;
+}
+@media (max-width: 600px) {
+  .winButtons button {
+    width: 32px;
+  }
+  .menubar > button {
+    width: 42px;
+  }
+  .titlebar > button {
+    width: 26px;
+  }
+  .dropdown {
+    min-width: 216px;
+  }
+}

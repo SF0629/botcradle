@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="BotCradle">
+  <rect x="24" y="16" width="80" height="54" rx="27" fill="#BDA8FF"/>
+  <rect x="45" y="32" width="10" height="21" rx="5" fill="#211735"/>
+  <rect x="73" y="32" width="10" height="21" rx="5" fill="#211735"/>
+  <path d="M2 51A8 8 0 0 1 18 51C19 71 38 86 64 86S109 71 110 51A8 8 0 0 1 126 51C126 86 99 112 64 112S2 86 2 51Z" fill="#896EF3"/>
+</svg>
